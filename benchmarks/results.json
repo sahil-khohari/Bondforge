@@ -1,0 +1,329 @@
+{
+  "generated_at_utc": "2026-12-06T07:39:13.205681+00:00",
+  "synthetic_workload_notice": "All benchmark payloads are explicitly synthetic workloads.",
+  "core": {
+    "methodology": "In-process Python perf_counter_ns after warm-up; synthetic term sheets and curves.",
+    "environment": {
+      "os": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+      "cpu_arch": "arm64",
+      "cpu_cores": 10,
+      "python_version": "3.13.14",
+      "packages": {
+        "pydantic": "2.14.4",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1",
+        "fastapi": "0.165.2"
+      }
+    },
+    "core_pricing": {
+      "ytm_5y_semiannual_30_360": {
+        "warmup_iterations": 30,
+        "iterations": 500,
+        "p50_ms": 0.57625,
+        "p95_ms": 0.62000175,
+        "p99_ms": 0.68229741,
+        "mean_ms": 0.5820989999999999,
+        "throughput_ops_per_sec": 1715.7811420677149,
+        "peak_traced_memory_kb": 41.763671875
+      },
+      "ytm_5y_monthly_act365": {
+        "warmup_iterations": 20,
+        "iterations": 300,
+        "p50_ms": 2.6732915,
+        "p95_ms": 2.7770372,
+        "p99_ms": 2.7972599099999997,
+        "mean_ms": 2.684082636666667,
+        "throughput_ops_per_sec": 372.4787264207386,
+        "peak_traced_memory_kb": 140.4013671875
+      },
+      "ytm_30y_semiannual_icma": {
+        "warmup_iterations": 20,
+        "iterations": 250,
+        "p50_ms": 4.5752915000000005,
+        "p95_ms": 4.653525,
+        "p99_ms": 4.69891017,
+        "mean_ms": 4.572311996000001,
+        "throughput_ops_per_sec": 218.67717366750705,
+        "peak_traced_memory_kb": 139.673828125
+      }
+    },
+    "curve_pricing": {
+      "small_5_nodes_log_linear": {
+        "warmup_iterations": 30,
+        "iterations": 500,
+        "p50_ms": 0.758583,
+        "p95_ms": 0.8114395999999999,
+        "p99_ms": 0.8534685799999999,
+        "mean_ms": 0.7639473499999999,
+        "throughput_ops_per_sec": 1307.8410387957467,
+        "peak_traced_memory_kb": 39.26171875
+      },
+      "medium_25_nodes_log_linear": {
+        "warmup_iterations": 30,
+        "iterations": 500,
+        "p50_ms": 0.838125,
+        "p95_ms": 1.76327855,
+        "p99_ms": 1.9905078299999992,
+        "mean_ms": 0.9166253199999999,
+        "throughput_ops_per_sec": 1090.0279527422217,
+        "peak_traced_memory_kb": 39.2578125
+      },
+      "large_100_nodes_log_linear": {
+        "warmup_iterations": 20,
+        "iterations": 300,
+        "p50_ms": 0.830938,
+        "p95_ms": 0.8947423000000001,
+        "p99_ms": 0.9391705899999999,
+        "mean_ms": 0.8358126366666666,
+        "throughput_ops_per_sec": 1195.5376557000995,
+        "peak_traced_memory_kb": 32.1328125
+      },
+      "medium_25_nodes_linear_zero": {
+        "warmup_iterations": 20,
+        "iterations": 300,
+        "p50_ms": 0.8597494999999999,
+        "p95_ms": 0.8919410500000002,
+        "p99_ms": 0.94727342,
+        "mean_ms": 0.8618327700000001,
+        "throughput_ops_per_sec": 1159.5003906066943,
+        "peak_traced_memory_kb": 32.13671875
+      }
+    },
+    "analytics": {
+      "duration_5y": {
+        "warmup_iterations": 20,
+        "iterations": 300,
+        "p50_ms": 0.8714165,
+        "p95_ms": 0.9156104,
+        "p99_ms": 0.9554867499999998,
+        "mean_ms": 0.87415193,
+        "throughput_ops_per_sec": 1143.1705152911975,
+        "peak_traced_memory_kb": 35.41015625
+      },
+      "convexity_5y": {
+        "warmup_iterations": 20,
+        "iterations": 300,
+        "p50_ms": 0.8831045,
+        "p95_ms": 0.92075865,
+        "p99_ms": 0.96791992,
+        "mean_ms": 0.8855876266666667,
+        "throughput_ops_per_sec": 1128.4272451235488,
+        "peak_traced_memory_kb": 35.33984375
+      },
+      "dv01_5y": {
+        "warmup_iterations": 20,
+        "iterations": 200,
+        "p50_ms": 1.179312,
+        "p95_ms": 1.24196665,
+        "p99_ms": 1.26611791,
+        "mean_ms": 1.181976455,
+        "throughput_ops_per_sec": 845.6263337139258,
+        "peak_traced_memory_kb": 33.021484375
+      },
+      "sensitivity_7_shocks_5y": {
+        "warmup_iterations": 10,
+        "iterations": 100,
+        "p50_ms": 2.458021,
+        "p95_ms": 2.5404204999999997,
+        "p99_ms": 2.5655114300000004,
+        "mean_ms": 2.45920755,
+        "throughput_ops_per_sec": 406.53050604917394,
+        "peak_traced_memory_kb": 46.8671875
+      },
+      "curve_effective_risk_5y": {
+        "warmup_iterations": 10,
+        "iterations": 100,
+        "p50_ms": 5.7287085,
+        "p95_ms": 5.80844855,
+        "p99_ms": 5.89963408,
+        "mean_ms": 5.72849836,
+        "throughput_ops_per_sec": 174.54514978327592,
+        "peak_traced_memory_kb": 116.9150390625
+      }
+    }
+  },
+  "batch": {
+    "methodology": "Mixed synthetic YTM + Curve batch pricing; measures whole-batch latency and per-bond effective throughput.",
+    "environment": {
+      "os": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+      "cpu_arch": "arm64",
+      "cpu_cores": 10,
+      "python_version": "3.13.14",
+      "packages": {
+        "pydantic": "2.14.4",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1",
+        "fastapi": "0.165.2"
+      }
+    },
+    "batches": {
+      "small_25": {
+        "batch_size": 25,
+        "sequential": {
+          "warmup_iterations": 3,
+          "iterations": 30,
+          "p50_ms": 19.37925,
+          "p95_ms": 19.99605815,
+          "p99_ms": 21.309007640000004,
+          "mean_ms": 19.4816291,
+          "throughput_ops_per_sec": 51.32800160066715,
+          "peak_traced_memory_kb": 93.4140625,
+          "effective_bonds_per_sec": 1283.2000400166787
+        },
+        "parallel_4_workers": {
+          "warmup_iterations": 3,
+          "iterations": 30,
+          "p50_ms": 20.3538745,
+          "p95_ms": 20.54147485,
+          "p99_ms": 20.67104964,
+          "mean_ms": 20.34123616666666,
+          "throughput_ops_per_sec": 49.15912972681563,
+          "peak_traced_memory_kb": 157.2265625,
+          "effective_bonds_per_sec": 1228.9782431703907
+        },
+        "parallel_8_workers": {
+          "warmup_iterations": 3,
+          "iterations": 30,
+          "p50_ms": 20.461354,
+          "p95_ms": 20.6212785,
+          "p99_ms": 20.64605082,
+          "mean_ms": 20.44653046666667,
+          "throughput_ops_per_sec": 48.90605637098878,
+          "peak_traced_memory_kb": 143.16015625,
+          "effective_bonds_per_sec": 1222.6514092747195
+        }
+      },
+      "medium_100": {
+        "batch_size": 100,
+        "sequential": {
+          "warmup_iterations": 3,
+          "iterations": 15,
+          "p50_ms": 78.795542,
+          "p95_ms": 79.01465,
+          "p99_ms": 79.02123,
+          "mean_ms": 78.78824153333333,
+          "throughput_ops_per_sec": 12.691443819896143,
+          "peak_traced_memory_kb": 266.46484375,
+          "effective_bonds_per_sec": 1269.1443819896144
+        },
+        "parallel_4_workers": {
+          "warmup_iterations": 3,
+          "iterations": 15,
+          "p50_ms": 81.173625,
+          "p95_ms": 82.6551876,
+          "p99_ms": 83.81427112,
+          "mean_ms": 81.42912226666665,
+          "throughput_ops_per_sec": 12.280430588115504,
+          "peak_traced_memory_kb": 519.37890625,
+          "effective_bonds_per_sec": 1228.0430588115503
+        },
+        "parallel_8_workers": {
+          "warmup_iterations": 3,
+          "iterations": 15,
+          "p50_ms": 82.665959,
+          "p95_ms": 96.1451213,
+          "p99_ms": 97.80862426,
+          "mean_ms": 85.29351960000001,
+          "throughput_ops_per_sec": 11.724036881156326,
+          "peak_traced_memory_kb": 525.6640625,
+          "effective_bonds_per_sec": 1172.4036881156326
+        }
+      },
+      "large_500": {
+        "batch_size": 500,
+        "sequential": {
+          "warmup_iterations": 3,
+          "iterations": 8,
+          "p50_ms": 400.61620849999997,
+          "p95_ms": 401.28036875,
+          "p99_ms": 401.40157375,
+          "mean_ms": 400.710010375,
+          "throughput_ops_per_sec": 2.4955595938846478,
+          "peak_traced_memory_kb": 1264.37109375,
+          "effective_bonds_per_sec": 1247.7797969423239
+        },
+        "parallel_4_workers": {
+          "warmup_iterations": 3,
+          "iterations": 8,
+          "p50_ms": 405.1535625,
+          "p95_ms": 406.17276645000004,
+          "p99_ms": 406.23151969,
+          "mean_ms": 405.257577875,
+          "throughput_ops_per_sec": 2.4675560395825746,
+          "peak_traced_memory_kb": 1508.5146484375,
+          "effective_bonds_per_sec": 1233.7780197912873
+        },
+        "parallel_8_workers": {
+          "warmup_iterations": 3,
+          "iterations": 8,
+          "p50_ms": 410.6532495,
+          "p95_ms": 411.70454585,
+          "p99_ms": 411.84307557,
+          "mean_ms": 410.224062375,
+          "throughput_ops_per_sec": 2.437681931306091,
+          "peak_traced_memory_kb": 1981.0791015625,
+          "effective_bonds_per_sec": 1218.8409656530455
+        }
+      }
+    }
+  },
+  "api": {
+    "methodology": "Explicitly separates in-process ASGI TestClient latency from live Uvicorn TCP loopback HTTP latency. Neither metric represents cross-region WAN network latency.",
+    "environment": {
+      "os": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+      "cpu_arch": "arm64",
+      "cpu_cores": 10,
+      "python_version": "3.13.14",
+      "packages": {
+        "pydantic": "2.14.4",
+        "numpy": "2.5.5",
+        "scipy": "1.18.1",
+        "fastapi": "0.165.2"
+      }
+    },
+    "in_process_testclient": {
+      "single_bond_price": {
+        "warmup_iterations": 15,
+        "iterations": 150,
+        "p50_ms": 2.577813,
+        "p95_ms": 2.8217662999999997,
+        "p99_ms": 2.922497,
+        "mean_ms": 2.606605046666666,
+        "throughput_ops_per_sec": 383.53354172006146,
+        "peak_traced_memory_kb": 643.3154296875
+      },
+      "batch_50_bonds": {
+        "warmup_iterations": 5,
+        "iterations": 25,
+        "p50_ms": 38.9025,
+        "p95_ms": 39.0942334,
+        "p99_ms": 39.39814308,
+        "mean_ms": 38.934606599999995,
+        "throughput_ops_per_sec": 25.68339006366142,
+        "peak_traced_memory_kb": 754.9775390625
+      }
+    },
+    "live_loopback_http_uvicorn": {
+      "single_bond_price": {
+        "warmup_iterations": 15,
+        "iterations": 150,
+        "p50_ms": 1.8311250000000001,
+        "p95_ms": 1.9817749999999998,
+        "p99_ms": 2.113412499999999,
+        "mean_ms": 1.846947846666667,
+        "throughput_ops_per_sec": 541.2245489020572,
+        "peak_traced_memory_kb": 963.720703125
+      },
+      "batch_50_bonds": {
+        "warmup_iterations": 5,
+        "iterations": 25,
+        "p50_ms": 36.574708,
+        "p95_ms": 38.103608599999994,
+        "p99_ms": 42.59344199999999,
+        "mean_ms": 36.9251384,
+        "throughput_ops_per_sec": 27.08091928602634,
+        "peak_traced_memory_kb": 1173.6103515625
+      }
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "snapshot_id": "DEMO-INR-SOV-2026-01-15",
+  "as_of": "2026-01-15T10:00:00Z",
+  "valuation_date": "2026-01-15",
+  "currency": "INR",
+  "quotes": [
+    {
+      "instrument_id": "INR-ZERO-3M",
+      "instrument_type": "ZERO_BOND",
+      "currency": "INR",
+      "observation_date": "2026-01-15",
+      "observed_at": "2026-01-15T09:58:00Z",
+      "maturity_date": "2026-04-15",
+      "quote_convention": "ZERO_RATE",
+      "bid_rate": "0.0640",
+      "mid_rate": "0.0645",
+      "ask_rate": "0.0650",
+      "source": "DEMO_SNAPSHOT_FIXTURE"
+    },
+    {
+      "instrument_id": "INR-ZERO-1Y",
+      "instrument_type": "ZERO_BOND",
+      "currency": "INR",
+      "observation_date": "2026-01-15",
+      "observed_at": "2026-01-15T09:58:00Z",
+      "maturity_date": "2027-01-15",
+      "quote_convention": "ZERO_RATE",
+      "bid_rate": "0.0670",
+      "mid_rate": "0.0675",
+      "ask_rate": "0.0680",
+      "source": "DEMO_SNAPSHOT_FIXTURE"
+    },
+    {
+      "instrument_id": "INR-ZERO-2Y",
+      "instrument_type": "ZERO_BOND",
+      "currency": "INR",
+      "observation_date": "2026-01-15",
+      "observed_at": "2026-01-15T09:58:00Z",
+      "maturity_date": "2028-01-15",
+      "quote_convention": "ZERO_RATE",
+      "bid_rate": "0.0695",
+      "mid_rate": "0.0700",
+      "ask_rate": "0.0705",
+      "source": "DEMO_SNAPSHOT_FIXTURE"
+    },
+    {
+      "instrument_id": "INR-ZERO-3Y",
+      "instrument_type": "ZERO_BOND",
+      "currency": "INR",
+      "observation_date": "2026-01-15",
+      "observed_at": "2026-01-15T09:58:00Z",
+      "maturity_date": "2029-01-15",
+      "quote_convention": "ZERO_RATE",
+      "bid_rate": "0.0715",
+      "mid_rate": "0.0720",
+      "ask_rate": "0.0725",
+      "source": "DEMO_SNAPSHOT_FIXTURE"
+    },
+    {
+      "instrument_id": "INR-ZERO-5Y",
+      "instrument_type": "ZERO_BOND",
+      "currency": "INR",
+      "observation_date": "2026-01-15",
+      "observed_at": "2026-01-15T09:58:00Z",
+      "maturity_date": "2031-01-15",
+      "quote_convention": "ZERO_RATE",
+      "bid_rate": "0.0740",
+      "mid_rate": "0.0745",
+      "ask_rate": "0.0750",
+      "source": "DEMO_SNAPSHOT_FIXTURE"
+    },
+    {
+      "instrument_id": "INR-ZERO-10Y",
+      "instrument_type": "ZERO_BOND",
+      "currency": "INR",
+      "observation_date": "2026-01-15",
+      "observed_at": "2026-01-15T09:58:00Z",
+      "maturity_date": "2036-01-15",
+      "quote_convention": "ZERO_RATE",
+      "bid_rate": "0.0765",
+      "mid_rate": "0.0770",
+      "ask_rate": "0.0775",
+      "source": "DEMO_SNAPSHOT_FIXTURE"
+    }
+  ]
+}

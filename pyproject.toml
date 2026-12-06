@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling>=1.27,<2.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bondforge"
+version = "0.1.0"
+description = "BONDForge: Deterministic High-Precision Bond Pricing & Analytics Engine"
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "pydantic>=2.10,<3.0",
+    "numpy>=2.2,<3.0",
+    "scipy>=1.15,<2.0",
+    "fastapi>=0.115,<1.0",
+    "uvicorn>=0.34,<1.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3,<10.0",
+    "hypothesis>=6.120,<7.0",
+    "httpx>=0.28,<1.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bondforge"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra -q"

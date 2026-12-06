@@ -1,0 +1,68 @@
+[
+  {
+    "label": "5Y Fixed Semi-Annual Corporate Bond (INR)",
+    "settlement_date": "2026-04-15",
+    "default_ytm": "0.0785",
+    "term_sheet": {
+      "bond_id": "YUBI-CORP-2031-8PCT",
+      "face_value": "100",
+      "currency": "INR",
+      "issue_date": "2026-01-15",
+      "maturity_date": "2031-01-15",
+      "coupon_type": "FIXED",
+      "coupon_rate": "0.08",
+      "frequency": 2,
+      "day_count": "30/360_US",
+      "business_day_convention": "MODIFIED_FOLLOWING",
+      "calendar_id": "WEEKENDS",
+      "end_of_month": true,
+      "stub_rule": "BACKWARD",
+      "ex_dividend_days": 0
+    }
+  },
+  {
+    "label": "3Y Amortizing Sinking-Fund Bond (INR)",
+    "settlement_date": "2026-04-15",
+    "default_ytm": "0.0825",
+    "term_sheet": {
+      "bond_id": "YUBI-AMORT-2029",
+      "face_value": "100",
+      "currency": "INR",
+      "issue_date": "2026-01-15",
+      "maturity_date": "2029-01-15",
+      "coupon_type": "FIXED",
+      "coupon_rate": "0.085",
+      "frequency": 1,
+      "day_count": "ACT/365F",
+      "business_day_convention": "FOLLOWING",
+      "calendar_id": "NONE",
+      "amortization_schedule": [
+        {"payment_date": "2027-01-15", "principal_amount": "30"},
+        {"payment_date": "2028-01-15", "principal_amount": "30"},
+        {"payment_date": "2029-01-15", "principal_amount": "40"}
+      ]
+    }
+  },
+  {
+    "label": "4Y Callable Step-Up Bond (INR)",
+    "settlement_date": "2026-04-15",
+    "default_ytm": "0.0760",
+    "term_sheet": {
+      "bond_id": "YUBI-CALL-STEP-2030",
+      "face_value": "100",
+      "currency": "INR",
+      "issue_date": "2026-01-15",
+      "maturity_date": "2030-01-15",
+      "coupon_type": "STEP_UP",
+      "coupon_rate": "0.075",
+      "frequency": 2,
+      "day_count": "ACT/ACT_ICMA",
+      "step_schedule": [
+        {"effective_date": "2028-01-15", "coupon_rate": "0.0875"}
+      ],
+      "call_put_schedule": [
+        {"exercise_date": "2028-01-15", "exercise_price": "101.5", "option_type": "CALL"}
+      ]
+    }
+  }
+]
