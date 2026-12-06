@@ -2,7 +2,7 @@ Submission Header: Problem 1 – High-Precision Bond Pricing Engine
 Candidate Name: [PENDING: Candidate Full Name]  
 Institution & Roll Identifier: [PENDING: Institution Name | Roll Number]  
 GitHub Repository Link: [PENDING: GitHub Repository URL]  
-Target Commit Hash: [PENDING: Implementation Freeze Commit SHA]
+Target Commit Hash: 5bc1edaafdc8c53ac68c09e163aceda3bd7da00b (implementation freeze; docs-only SHA follows in Git log)
 
 ### 1. Problem Definition
 Institutional debt platforms require deterministic, audit-traceable bond pricing without binary floating-point drift. **BONDForge** solves fixed-income valuation across heterogeneous term-sheet conventions, day-count fractions, payment calendars, yield curves, interest-rate sensitivities, and empirical price elasticity of demand while enforcing strict mathematical invariants and explicit failure boundaries.
