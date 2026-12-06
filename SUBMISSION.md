@@ -1,7 +1,7 @@
 Submission Header: Problem 1 – High-Precision Bond Pricing Engine  
 Candidate Name: [PENDING: Candidate Full Name]  
 Institution & Roll Identifier: [PENDING: Institution Name | Roll Number]  
-GitHub Repository Link: [PENDING: GitHub Repository URL]  
+GitHub Repository Link: https://github.com/sahil-khohari/Bondforge  
 Target Commit Hash: 5bc1edaafdc8c53ac68c09e163aceda3bd7da00b (implementation freeze; docs-only SHA follows in Git log)
 
 ### 1. Problem Definition
